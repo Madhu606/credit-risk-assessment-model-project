@@ -1,0 +1,38 @@
+{
+  "name": "Dark Pink Brown Pro",
+  "dataColors": [
+    "#D16D8A",
+    "#C08081",
+    "#A0526D",
+    "#8B3A3A",
+    "#E6A4B4",
+    "#F2B8C6"
+  ],
+  "background": "#2B1B1F",
+  "foreground": "#F5E6E8",
+  "tableAccent": "#D16D8A",
+
+  "visualStyles": {
+    "*": {
+      "*": {
+        "color": [
+          { "solid": { "color": "#F5E6E8" } }
+        ],
+        "titleText": [
+          {
+            "color": { "solid": { "color": "#F2B8C6" } },
+            "fontSize": 14
+          }
+        ],
+        "background": [
+          { "solid": { "color": "#3A2529" } }
+        ],
+        "border": [
+          {
+            "color": { "solid": { "color": "#6E2C3A" } }
+          }
+        ]
+      }
+    }
+  }
+}

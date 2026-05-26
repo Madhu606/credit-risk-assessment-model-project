@@ -1,0 +1,34 @@
+{
+  "name": "Dark Pink Brown Gradient",
+  "dataColors": [
+    "#D16D8A",
+    "#A0526D",
+    "#8B3A3A",
+    "#C08081",
+    "#6E2C3A",
+    "#E6A4B4"
+  ],
+  "background": "#2B1B1F",
+  "foreground": "#F5E6E8",
+  "tableAccent": "#D16D8A",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "color": [
+          {
+            "solid": {
+              "color": "#F5E6E8"
+            }
+          }
+        ],
+        "background": [
+          {
+            "solid": {
+              "color": "#2B1B1F"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

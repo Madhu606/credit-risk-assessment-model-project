@@ -1,0 +1,13 @@
+{
+  "name": "Dark Elegant Theme",
+  "dataColors": [
+    "#00E5FF",
+    "#FF4081",
+    "#FFD740",
+    "#69F0AE",
+    "#B388FF"
+  ],
+  "background": "#1E1E1E",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#00E5FF"
+}
